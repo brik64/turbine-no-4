@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title">
+<title id="title">One missing second changes the answer</title>
+<rect width="1120" height="510" rx="18" fill="#101a26"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="48" y="50" fill="#76dfc6" font-size="17" font-weight="700" text-anchor="start">BRIK64    /    TURBINE NO. 4</text>
+<text x="1070" y="50" fill="#adbdcc" font-size="16" font-weight="400" text-anchor="end">SYNTHETIC DATA</text>
+<text x="48" y="101" fill="#f5f8fc" font-size="35" font-weight="600" text-anchor="start">One missing second changes the answer</text>
+<path d="M48 131 L1072 131" stroke="#2c3c4d" stroke-width="2"/>
+<text x="48" y="174" fill="#f5f8fc" font-size="23" font-weight="400" text-anchor="start">Complete window</text>
+<path d="M48 366 L520 366" stroke="#2c3c4d" stroke-width="2"/>
+<rect x="79" y="320" width="98" height="46" rx="5" fill="#76dfc6"/>
+<text x="128" y="308" fill="#f5f8fc" font-size="19" font-weight="400" text-anchor="middle">100 W</text>
+<text x="128" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">0–1 s</text>
+<rect x="234" y="274" width="98" height="92" rx="5" fill="#76dfc6"/>
+<text x="283" y="262" fill="#f5f8fc" font-size="19" font-weight="400" text-anchor="middle">200 W</text>
+<text x="283" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">1–2 s</text>
+<rect x="389" y="228" width="98" height="138" rx="5" fill="#76dfc6"/>
+<text x="438" y="216" fill="#f5f8fc" font-size="19" font-weight="400" text-anchor="middle">300 W</text>
+<text x="438" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">2–3 s</text>
+<text x="48" y="460" fill="#76dfc6" font-size="28" font-weight="600" text-anchor="start">166,666 µWh</text>
+<text x="584" y="174" fill="#f5f8fc" font-size="23" font-weight="400" text-anchor="start">Missing reading</text>
+<path d="M584 366 L1056 366" stroke="#2c3c4d" stroke-width="2"/>
+<rect x="615" y="320" width="98" height="46" rx="5" fill="#76dfc6"/>
+<text x="664" y="308" fill="#f5f8fc" font-size="19" font-weight="400" text-anchor="middle">100 W</text>
+<text x="664" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">0–1 s</text>
+<text x="819" y="310" fill="#ffaf86" font-size="19" font-weight="400" text-anchor="middle">Missing</text>
+<text x="819" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">1–2 s</text>
+<rect x="925" y="228" width="98" height="138" rx="5" fill="#76dfc6"/>
+<text x="974" y="216" fill="#f5f8fc" font-size="19" font-weight="400" text-anchor="middle">300 W</text>
+<text x="974" y="395" fill="#adbdcc" font-size="18" font-weight="400" text-anchor="middle">2–3 s</text>
+<text x="584" y="460" fill="#ffaf86" font-size="28" font-weight="600" text-anchor="start">UNKNOWN</text>
+</g>
+</svg>
