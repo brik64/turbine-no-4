@@ -13,7 +13,7 @@ The source contract is `src/integrator.c`. `baseline/reference.py` is an indepen
 ```bash
 cc -std=c99 -Wall -Wextra -Werror tests/test_integrator.c -o /tmp/turbine-no-4-test
 /tmp/turbine-no-4-test
-python3 tests/compare.py
+python3 -m tests.compare
 ```
 
 The arithmetic is intentionally narrow. It is not a turbine simulator, a telemetry decoder or evidence for C generally. The data are synthetic and labelled.
