@@ -1,0 +1,11 @@
+{
+  "project": "Turbine No. 4",
+  "language": "C",
+  "industry": "Wind energy",
+  "planned_entrypoint": "src/integrator.c",
+  "status": "scaffold",
+  "source": "https://iea-wind.org/task51/task51-information-portal/benchmarks/",
+  "oracle": "Compare per-window integrals against an independent high-precision implementation.",
+  "negative_control": "Missing telemetry must remain unknown, not zero output.",
+  "verification_status": "not_run"
+}
