@@ -1,8 +1,8 @@
-![A row of wind turbines emerging from low morning mist, with the first light catching the blades](brand/cover.jpg)
+![BRIK64. Power: zero. Wind: maybe. The sensor went quiet. The spreadsheet called it calm.](brand/banner.jpg)
 
 # Turbine No. 4
 
-**C · wind energy · private BRIK64 reference experiment**
+**C · wind energy · BRIK64 reference experiment**
 
 [Run the experiment](#reproduce-the-experiment) · [Test cases](fixtures/cases.json) · [Protocol](docs/PROTOCOL.md) · [Silent Errors](https://github.com/brik64/silent-errors-ai-science) · [BRIK64](https://brik64.tech/)
 
@@ -303,7 +303,7 @@ These are boundaries of the experiment, not footnotes to be removed. Keeping the
 
 ## Tracking and acknowledgements
 
-This private reference experiment is tracked as [BRIK64-313](https://linear.app/brik64/issue/BRIK64-313/c-perfil-de-entrada-con-abi-y-semantica-acotadas). The local <code>TelemetrySample</code> definition is the experiment's ABI. No platform ABI claim is made.
+The local <code>TelemetrySample</code> definition is the experiment's ABI. No platform ABI claim is made.
 
 The source boundary points to the [IEA Wind Task 51 information portal](https://iea-wind.org/task51/task51-information-portal/benchmarks/) as a possible domain reference. No data are copied from that portal into this repository.
 
