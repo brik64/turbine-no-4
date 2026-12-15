@@ -2,10 +2,12 @@
   "project": "Turbine No. 4",
   "language": "C",
   "industry": "Wind energy",
-  "planned_entrypoint": "src/integrator.c",
-  "status": "scaffold",
+  "entrypoint": "src/integrator.c",
+  "status": "bounded-reference",
   "source": "https://iea-wind.org/task51/task51-information-portal/benchmarks/",
   "oracle": "Compare per-window integrals against an independent high-precision implementation.",
   "negative_control": "Missing telemetry must remain unknown, not zero output.",
-  "verification_status": "not_run"
+  "verification_status": "local-reference-tests",
+  "data_policy": "synthetic labelled telemetry only; no operational turbine data bundled",
+  "coverage": "non-negative integer-W windows, exact fixed-point conversion and unknown sample handling"
 }

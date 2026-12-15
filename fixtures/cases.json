@@ -1,0 +1,6 @@
+[
+  { "id": "steady_window", "label": "three valid samples", "interval_ms": 1000, "samples": [{"watts":100,"valid":true},{"watts":200,"valid":true},{"watts":300,"valid":true}], "expected": {"status":"OK","micro_wh":166666} },
+  { "id": "conversion_boundary", "label": "one sample / exact fractional conversion", "interval_ms": 1000, "samples": [{"watts":18,"valid":true}], "expected": {"status":"OK","micro_wh":5000} },
+  { "id": "missing_is_unknown", "label": "missing telemetry negative control", "interval_ms": 1000, "samples": [{"watts":100,"valid":true},{"watts":0,"valid":false},{"watts":300,"valid":true}], "expected": {"status":"UNKNOWN","micro_wh":0} },
+  { "id": "holdout_window", "label": "reserved holdout", "interval_ms": 250, "samples": [{"watts":1000,"valid":true},{"watts":1500,"valid":true},{"watts":2000,"valid":true},{"watts":2500,"valid":true}], "expected": {"status":"OK","micro_wh":486111} }
+]

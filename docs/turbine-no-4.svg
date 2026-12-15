@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Turbine No. 4 fixed-point telemetry</title><desc id="desc">An authored dark illustration of a wind turbine telemetry window with four green sample points and an integer energy result.</desc>
+  <rect width="1200" height="560" fill="#081417"/><path d="M0 460 Q220 380 450 452 T900 430 T1200 450" fill="none" stroke="#1c5960" stroke-width="3"/>
+  <path d="M230 425 L230 180 M230 270 L120 210 M230 270 L335 170 M230 270 L270 400" stroke="#b6f5e1" stroke-width="10" stroke-linecap="round"/><circle cx="230" cy="270" r="18" fill="#54d3ff"/>
+  <path d="M500 390 L500 160" stroke="#577b81" stroke-width="2"/><path d="M500 390 L1060 390" stroke="#577b81" stroke-width="2"/><polyline points="500,330 650,274 800,220 950,160 1060,125" fill="none" stroke="#9cf6c8" stroke-width="7"/>
+  <g fill="#9cf6c8"><circle cx="500" cy="330" r="10"/><circle cx="650" cy="274" r="10"/><circle cx="800" cy="220" r="10"/><circle cx="950" cy="160" r="10"/></g>
+  <rect x="690" y="60" width="360" height="82" rx="16" fill="#122c2a" stroke="#38b89b"/><text x="725" y="98" fill="#dbfff3" font-family="Inter,Arial" font-size="23">window energy</text><text x="725" y="128" fill="#9ee4d1" font-family="Inter,Arial" font-size="21">486,111 µWh · fixed point</text>
+  <text x="70" y="510" fill="#8eb2c7" font-family="Inter,Arial" font-size="21">Synthetic telemetry · missing values stay UNKNOWN · no operational turbine data</text>
+</svg>
