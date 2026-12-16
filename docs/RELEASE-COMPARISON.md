@@ -1,5 +1,25 @@
 # Release comparison · turbine-no-4
 
+## v0.1.9 · New circuit representation, unchanged outcomes
+
+[Source revision](https://github.com/brik64/turbine-no-4/tree/24c1866a154645ddf46be6cc2b6f011d8f443eb6) · [Signed CLI](https://github.com/brik64/brik64/releases/tag/v0.1.9) · Profile `c-energy-v1` · Workspace checked 2026-12-16T05:30:31.819Z
+
+We ran the public macOS arm64 CLI on the pinned checkout and validated the same five cases in Workspace. Compared with v0.1.8 on that checkout, all five PCD hashes changed as the decisions moved to monomer circuits with explicit EVA composition. Inputs, expected integers, observed values and verdicts stayed the same. The profile did not gain or lose cases.
+
+| Case | Expected | Observed | CLI | Workspace | PCD SHA-256 |
+| --- | ---: | ---: | --- | --- | --- |
+| `steady_window` | 166666 | 166666 | PASS | PASS | `2a00cb1ee2064e7f1f43788e1f6acd0a9a77e38f49f916c06046d31746e48be0` |
+| `conversion_boundary` | 5000 | 5000 | PASS | PASS | `00f9460ea28c105c8abe35a1248ded391674500fb660bdfec8cb425c1901187b` |
+| `missing_is_unknown` | -1 | -1 | PASS | PASS | `a52b52bcfd27fa70be43608af8bb98ba924eede6ca3de32fa465c01d34dd7b9a` |
+| `holdout_window` | 486111 | 486111 | PASS | PASS | `ba7c051bdca62e075c9e9862bff290cc7d1e69d0c792a3234b1c745c3c6781d7` |
+| `valid_zero` | 0 | 0 | PASS | PASS | `caef1afa0af6ea0d0d287ef26e9e6073bc4ccfffd9af6076886f68c90a95f8fd` |
+
+All five CLI hashes matched the saved Workspace receipts. Compare cases by source revision, case ID and expectation. Different cases can share the same circuit. A verdict applies only to the tested input. The hosted receipts did not identify a specific engine binary.
+
+- Blueprint SHA-256 `e5177ae5007feaca313692f11fe3e4a14ce5213af3aaaf98bf2d416a91c608c7`
+- EVA library SHA-256 `2c06ad237836b69859e32369adb4527076d0273a07e75b1ff681721ce02f7a8f`
+- Skipped cases: 0. Files outside the profile: 1 (`tests/test_integrator.c`).
+
 ## v0.1.8 · first extraction baseline
 
 [Source](https://github.com/brik64/turbine-no-4/tree/ed33f7ba327c0dac2fa7c7e60724ce0b99cb4870) · [CLI](https://github.com/brik64/brik64/releases/tag/v0.1.8) · profile `c-energy-v1`
