@@ -259,21 +259,23 @@ cat docs/PROTOCOL.md
 
 Do not edit generated PCDs or treat a passing local fixture as evidence for production deployment. Keep a new run's compiler version, Python version, source revision, fixture hash and output receipts with the resulting evidence pack.
 
-## Inspect with BRIK64 CLI v0.1.8
+## Inspect with BRIK64 CLI v0.1.9
 
-The supported BRIK64 v0.1.8 profile can extract the reviewed telemetry decision from this repository:
+The supported BRIK64 v0.1.9 profile can extract the reviewed telemetry decision from this repository:
 
 ```bash
 brik64 extract . --out ../turbine-no-4-blueprint
 ```
 
-Open the generated Markdown, Mermaid and JSON views in the output directory. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
+Review `logic.mmd` and `report.json`. Keep `eva-library.json` beside the PCDs. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
 
 ```bash
-brik64 extract . --out ../turbine-no-4-blueprint --validate
+brik64 extract . --out ../turbine-no-4-validation --validate
 ```
 
 The extraction profile is bounded to the fixed-point integration decision represented by `src/integrator.c`. It does not claim general C coverage, physical turbine modelling or operational telemetry analysis. Workspace is the preferred place to review the visual Blueprint. The v0.1.9 review contract uses Markdown, Mermaid and JSON as its agent-facing outputs.
+
+The [v0.1.9 comparison](docs/RELEASE-COMPARISON.md) records new circuit hashes and unchanged verdicts for the five cases.
 
 ## v0.1.8 evidence baseline
 
